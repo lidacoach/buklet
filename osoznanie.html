@@ -59,7 +59,7 @@
 
   .step-marker {
     text-align: center; font-weight: 500; font-size: 13px; letter-spacing: 2px;
-    color: var(--gold-dark); margin-top: 28px; text-transform: uppercase;
+    color: #000; margin-top: 28px; text-transform: uppercase; font-weight: 700;
   }
   .course-title {
     font-family: 'Cormorant Garamond', serif; font-weight: 600;
@@ -213,6 +213,31 @@
     .part-section { padding: 22px 18px; }
     .modal { padding: 24px 20px; }
   }
+  .header .trainer-name { }
+  .section-header { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; }
+  .section-accent { width: 5px; height: 26px; border-radius: 3px; flex-shrink: 0; background: var(--dark-teal); }
+  .section-title-h { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 23px; color: var(--dark); line-height: 1.25; }
+  .quiet-list { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; color: var(--dark-teal); line-height: 1.5; }
+  .accent-line { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 22px; color: var(--deep-emerald); letter-spacing: 1px; }
+  .no-list { font-weight: 500; color: var(--deep-emerald); }
+  .block-label { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-dark); margin: 26px 0 10px; }
+  .skill-card { background: rgba(255,255,255,0.75); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; border: 1px solid rgba(200,210,200,0.5); }
+  .skill-card.extra { background: rgba(244,197,66,0.07); }
+  .skill-title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; color: var(--deep-emerald); margin-bottom: 6px; line-height: 1.3; }
+  .skill-desc { font-size: 15px; color: var(--desc); line-height: 1.7; }
+  .skill-desc p { margin-bottom: 4px; }
+  .dot-list { list-style: none; margin: 0 0 12px; padding: 0; }
+  .dot-list li { position: relative; padding-left: 20px; margin-bottom: 8px; }
+  .dot-list li::before { content: "•"; position: absolute; left: 4px; color: var(--gold); }
+  .triad { text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 19px; line-height: 1.5; color: var(--dark-teal); margin: 22px 0; }
+  .triad b { color: var(--deep-emerald); }
+  .leader { text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; color: var(--mid); margin: 18px 0; }
+  .btn-next { display: block; text-align: center; padding: 15px 20px; border-radius: 12px; font-size: 15px; font-weight: 600; text-decoration: none; margin: 14px 0 10px; border: 2px solid var(--dark-teal); color: var(--dark-teal); letter-spacing: 0.3px; }
+  .btn-back { display: block; text-align: center; padding: 13px 20px; border-radius: 12px; font-size: 14px; text-decoration: none; color: var(--mid); border: 1px solid rgba(200,210,200,0.8); margin-bottom: 10px; }
+  .cta { text-align: center; font-size: 16px; line-height: 1.7; margin: 18px 0; }
+  .step-word { font-weight: 700; color: #000; }
+  .part-badge { display: block; width: fit-content; margin: 12px auto 0; padding: 6px 22px; border: 2px solid var(--gold); border-radius: 30px; font-family: 'Raleway', sans-serif; font-style: normal; font-weight: 700; font-size: 16px; letter-spacing: 2px; text-transform: uppercase; color: var(--deep-emerald); background: rgba(244,197,66,0.12); }
+  .part-sub { display: block; margin-top: 8px; }
 </style>
 </head>
 <body>
@@ -220,97 +245,209 @@
 
   <div class="header">
     <div class="school-name">Школа Осознанного Творения</div>
+    <div class="trainer-name">Лида Приходченко</div>
+    <div class="trainer-title">Медиатор по моделированию радостного настоящего, трансформационный тренер</div>
     <div class="gold-line"></div>
   </div>
 
   <div class="step-marker">Вторая ступень</div>
   <div class="course-title">Осознание</div>
-  <div class="course-program">Курс «Total Emotional Cleaning · Жизнь в кайф»</div>
+  <div class="course-program">Курс «Total Emotional Cleaning · Жизнь в кайф»<span class="part-badge">Часть первая</span></div>
 
   <div class="text-block intro">
-    Этот курс - о том, как наблюдать себя непрерывно: днём, ночью, во сне, в момент мысли и в момент выбора.
+    А что, если реальность, в которой тебе хочется жить, уже доступна тебе прямо сейчас?
   </div>
 
   <div class="text-block">
-    <p>Вы научитесь видеть слои собственного сознания, понимать, как устроены мышление, время и сны, и работать с физическим миром как с продолжением себя - без эзотерики, активаций и психотехник «на веру».</p>
-    <p>Никаких космических энергий и третьих глаз - только то, что вы можете проверить на себе.</p>
-    <p>Каждое занятие даёт результат, который вы переносите в свою жизнь за неделю до следующего шага.</p>
-    <p>Курс для тех, кто уже наблюдал за собой и хочет наконец собрать эту «кашу» в понятную систему - и научиться управлять своей реальностью из ясной точки, оставаясь собой.</p>
+    <p class="quiet-list">Не когда появятся деньги.<br>Не когда изменятся обстоятельства.<br>Не когда ты станешь достаточно хорошей, подготовленной или достойной.<br>Не когда наступит то самое долгожданное будущее.</p>
+    <p class="accent-line">А СЕЙЧАС.</p>
+    <p>Мы привыкли воспринимать жизнь как последовательность событий. Есть прошлое, которое нас сформировало, настоящее, в котором мы находимся, и будущее, которое пытаемся создать.</p>
+    <p>Но что, если посмотреть на устройство реальности совершенно иначе?</p>
+    <p>Что, если исследовать возможность того, что всё происходит в моменте СЕЙЧАС, а наше внутреннее состояние это ключ к взаимодействию с желаемой реальностью?</p>
+    <p>Именно этим мы будем заниматься на <strong class="step-word">второй ступени</strong> курса «Жизнь в кайф» - «Осознание».</p>
   </div>
 
-  <div class="text-block" style="text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; color: var(--mid); margin-top: 18px;">
-    <p>Ведущий - трансформационный тренер эмоционального интеллекта Лида Приходченко</p>
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Искусство осознанного творения реальности</div>
+  </div>
+  <div class="text-block">
+    <p>На <strong class="step-word">первой ступени</strong> «Пробуждение» мы исследовали, как формируется наш жизненный опыт, как работают убеждения и привычные эмоциональные реакции.</p>
+    <p>На <strong class="step-word">второй ступени</strong> мы идём дальше.</p>
+    <p>Мы начинаем исследовать, как осознанно выбирать реальность, в которой хочется жить.</p>
+    <p>В основе курса - модель восприятия реальности, в которой время рассматривается иначе, чем мы привыкли, а внутреннее состояние становится инструментом творения.</p>
+    <p>Мы будем исследовать идею частотного перехода в желаемую реальность через собственное внимание, чувства, мысли и выбор.</p>
+    <p>Не принимать эту идею на веру, а наблюдать, экспериментировать и самостоятельно исследовать её применение в повседневной жизни.</p>
+    <p class="no-list">Никаких космических активаций.<br>Никакого открытия третьего глаза.<br>Никакой необходимости верить в то, что говорит тренер.</p>
+    <p>Твой собственный опыт станет главным инструментом исследования.</p>
   </div>
 
-  <div class="divider"></div>
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Какие навыки ты будешь осваивать?</div>
+  </div>
+  <div class="block-label">1-й блок</div>
+  <div class="skill-card">
+    <div class="skill-title">1. Быть хозяйкой своего внимания.</div>
+    <div class="skill-desc">
+      <p>Замечать, когда внимание уносит тебя в прошлое, привычную роль или воображаемый сценарий, и самостоятельно возвращать его туда, куда ты выбираешь.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">2. Ловить мысль за хвост.</div>
+    <div class="skill-desc">
+      <p>Исследовать, откуда появилась мысль, что привело тебя к ней и насколько осознанно ты выбираешь продолжать думать в этом направлении.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">3. Менять картину на ходу.</div>
+    <div class="skill-desc">
+      <p>Замечать момент, когда ты напряглась, застряла или начала воспроизводить привычный сценарий. Останавливаться и открывать для себя другой вариант развития событий.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">4. Выбирать, из какой Себя жить.</div>
+    <div class="skill-desc">
+      <p>Различать привычную версию себя и ту, которой хочется быть.</p>
+      <p>Исследовать возможность действовать из состояния «Всё хорошо», не дожидаясь изменения обстоятельств.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">5. Вспоминать Себя будущую.</div>
+    <div class="skill-desc">
+      <p>Исследовать желаемую версию себя не как далёкую цель, а как состояние, с которым можно взаимодействовать уже сейчас.</p>
+      <p>Замечать, как меняются твоё восприятие, движения, решения и внимание.</p>
+    </div>
+  </div>
+  <div class="skill-card extra">
+    <div class="skill-title">Факультатив. Превращать «Всё хорошо» в личный опыт.</div>
+    <div class="skill-desc">
+      <p>Учиться задавать точные вопросы, замечать возникающие ответы и проверять полученные открытия на практике.</p>
+    </div>
+  </div>
 
-  <!-- PART 1 -->
+  <div class="block-label">2-й блок</div>
+  <div class="skill-card">
+    <div class="skill-title">1. Поднимать градус своей темы.</div>
+    <div class="skill-desc">
+      <p>Исследовать то, что действительно тебя волнует. Замечать своё состояние в этой теме, менять его и вовремя переключаться, не превращая творение в напряжённую работу.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">2. Шагать сквозь «Пока нет».</div>
+    <div class="skill-desc">
+      <p>Не позволять отсутствию желаемого результата определять твоё сегодняшнее состояние. Исследовать удовольствие от желаемого, не оглядываясь постоянно на обстоятельства с вопросом: «Ну и где?»</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">3. Переключаться из «Надо» в «Выбираю».</div>
+    <div class="skill-desc">
+      <p>Замечать, когда включаются спешка, контроль, нехватка времени и желание додавить ситуацию.</p>
+      <p>Возвращаться к осознанному выбору и получать удовольствие от настоящего момента.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">4. Выходить из автопилота.</div>
+    <div class="skill-desc">
+      <p>Менять привычные маршруты, действия и способы взаимодействия с окружающим миром.</p>
+      <p>Исследовать, что нового становится доступно твоему вниманию, когда ты перестаёшь воспроизводить одно и то же.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">5. Выбирать, что пропускать через тело.</div>
+    <div class="skill-desc">
+      <p>Осознанно выбирать мысли, на которых хочется удерживать внимание. Исследовать красоту, удовольствие и желаемые состояния через телесные ощущения, не отвлекаясь на постоянную проверку результата.</p>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">В чём особенность этого курса?</div>
+  </div>
+  <div class="text-block">
+    <p>Мы будем исследовать себя в самых разных состояниях: днём, ночью, во сне, в момент возникновения мысли и в момент совершения выбора.</p>
+    <p>Твоё сознание, восприятие времени, сновидения, внимание, тело и взаимодействие с физическим миром станут пространством для практических экспериментов.</p>
+    <p>Здесь вся твоя жизнь становится лабораторией творения.</p>
+    <p>Каждое занятие это новый навык, который ты переносишь в свою повседневную жизнь.</p>
+    <p>Не просто узнаёшь, как можно иначе.<br>А начинаешь пробовать иначе жить.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Для кого этот курс?</div>
+  </div>
+  <div class="text-block">
+    <ul class="dot-list">
+      <li>Для тех, кто уже многое знает о себе, но хочет выйти за пределы привычного понимания.</li>
+      <li>Для тех, кто устал пытаться изменить свою жизнь исключительно через усилия, контроль и борьбу с обстоятельствами.</li>
+      <li>Для тех, кому интересно исследовать природу реальности и собственную роль в формировании жизненного опыта.</li>
+      <li>Для тех, кто хочет не просто мечтать о желаемой жизни, а осваивать навыки её осознанного творения.</li>
+    </ul>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Как проходит обучение?</div>
+  </div>
   <div class="part-section">
     <div class="part-label">Часть 1</div>
     <div class="part-title">11 вебинаров</div>
-    <div class="part-start">Старт - 6 июня 2026 года</div>
-
     <div class="part-info">
-      <p>Каждую субботу в 10:00 утра по времени Калифорнии (PST) в закрытой группе Телеграм появляется новая запись.</p>
-      <p>Длительность одного вебинара - от 30 минут до 1,5 часов.</p>
-      <p>Практики даются в вебинаре как домашние задания.</p>
-      <p>В закрытой группе - обсуждение между участниками.</p>
+      <p>Первая часть ступени «Осознание» включает:</p>
+      <p>· 11 вебинаров в записи.</p>
+      <p>· Продолжительность каждого вебинара от 30 минут до 1,5 часов.</p>
+      <p>· Практические задания для самостоятельного исследования.</p>
+      <p>· Закрытую группу Telegram для обсуждений и обмена опытом между участниками.</p>
+      <p style="margin-top:10px;">Рекомендую уделять каждому занятию одну неделю, чтобы полученная информация успевала превращаться в собственный опыт.</p>
+      <p>На первой части ступени мы знакомимся с новой моделью восприятия реальности, исследуем её и осваиваем инструменты взаимодействия с ней.</p>
+      <p>На второй части - погружаемся глубже.</p>
     </div>
-
-    <div class="tariffs-label">Тарифы Части 1:</div>
-
-    <button class="pay-btn pay-btn-1" onclick="openPayment('1 вебинар (Часть 1)', 49, 'Осознание - 1 вебинар')">
-      ОПЛАТИТЬ 1 ВЕБИНАР - $49
-    </button>
-    <button class="pay-btn pay-btn-2" onclick="openPayment('4 вебинара (Часть 1)', 190, 'Осознание - 4 вебинара')">
-      ОПЛАТИТЬ 4 ВЕБИНАРА - $190
-    </button>
-    <button class="pay-btn pay-btn-3" onclick="openPayment('Все 11 вебинаров (Часть 1)', 510, 'Осознание - Часть 1 (11 вебинаров)')">
-      ОПЛАТИТЬ 11 ВЕБИНАРОВ - $510
-    </button>
   </div>
 
-  <!-- PART 2 -->
+  <div class="text-block">
+    <p class="quiet-list">А что, если творение - это не достижение результата?<br>Что, если это процесс, которым можно наслаждаться?</p>
+    <p>Не ждать желаемого будущего, чтобы начать радоваться.<br>Не проверять постоянно, изменилось ли что-нибудь снаружи.<br>Не превращать свои желания в очередной список задач.</p>
+    <p>А исследовать, каково это - жить из состояния, в котором тебе уже хорошо.</p>
+    <p>Выбирать не только то, чего тебе хочется, но и то, какой Собой тебе хочется проживать каждый момент.</p>
+  </div>
+
+  <div class="triad">
+    <b>«Пробуждение»</b> - осознать Себя Автором.<br>
+    <b>«Осознание»</b> - освоить навыки осознанного авторства.<br>
+    <b>«Жизнь в кайф»</b> - наслаждаться самим процессом творения.
+  </div>
+
+  <div class="text-block">
+    <p>Приглашаю тебя в это исследование.<br>С любопытством и с удовольствием.<br>Без необходимости кому-либо что-либо доказывать.</p>
+  </div>
+
+  <div class="text-block intro" style="text-align:center;">А что, если прямо сейчас тебе доступно гораздо больше, чем ты привыкла считать возможным?</div>
+
   <div class="part-section">
-    <div class="part-label">Часть 2</div>
-    <div class="part-title">12 вебинаров</div>
-    <div class="part-start">Старт - 5 сентября 2026 года</div>
-
-    <div class="part-info">
-      <p>Условия и формат - те же, что в Части 1.</p>
-      <p>Подробное описание появится ближе к старту.</p>
-    </div>
-
-    <div class="tariffs-label">Тарифы Части 2:</div>
-
-    <button class="pay-btn pay-btn-1" onclick="openPayment('1 вебинар (Часть 2)', 49, 'Осознание Часть 2 - 1 вебинар')">
-      ОПЛАТИТЬ 1 ВЕБИНАР - $49
+    <div class="part-label">Оплата</div>
+    <button class="pay-btn pay-btn-2" onclick="openPayment('Первая часть курса', 539, 'Осознание - Часть 1')">
+      ОПЛАТИТЬ ПЕРВУЮ ЧАСТЬ КУРСА - $539
     </button>
-    <button class="pay-btn pay-btn-2" onclick="openPayment('4 вебинара (Часть 2)', 190, 'Осознание Часть 2 - 4 вебинара')">
-      ОПЛАТИТЬ 4 ВЕБИНАРА - $190
-    </button>
-    <button class="pay-btn pay-btn-3" onclick="openPayment('Все 12 вебинаров (Часть 2)', 510, 'Осознание - Часть 2 (12 вебинаров)')">
-      ОПЛАТИТЬ 12 ВЕБИНАРОВ - $510
+    <button class="pay-btn pay-btn-3" onclick="openPayment('Весь курс', 980, 'Осознание - весь курс')">
+      ОПЛАТИТЬ ВЕСЬ КУРС - $980
     </button>
   </div>
 
-  <!-- Upgrade info -->
   <div class="part-section" style="background: rgba(244,197,66,0.06);">
     <div class="part-label" style="color: var(--gold-dark);">Возможность апгрейда</div>
     <div class="part-info" style="margin-bottom: 0;">
-      <p>Начали с одного вебинара и хочется продолжить - можно доплатить разницу:</p>
-      <p>· С 1 вебинара ($49) до 4 вебинаров - доплата $141</p>
-      <p>· С 1 вебинара ($49) до полного курса - доплата $461</p>
-      <p>· С 4 вебинаров ($190) до полного курса - доплата $320</p>
-      <p style="margin-top: 12px;">Оплачивайте разницу тем же способом, в комментарии указывайте «Апгрейд: было [X], стало [Y]».</p>
+      <p>При оплате сразу за первую и вторую части скидка 98 долларов.</p>
     </div>
   </div>
 
-  <!-- Payment info -->
   <div class="pay-info">
     <p><strong>После оплаты:</strong></p>
-    <p>Пришлите скриншот оплаты в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю вас в закрытую группу.</p>
+    <p>Пришли скриншот оплаты в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю тебя в закрытую группу.</p>
   </div>
+
+  <a href="https://t.me/lidacoach" target="_blank" class="btn-next">НАПИСАТЬ МНЕ В TELEGRAM</a>
+  <a href="osoznanie-2.html" class="btn-next">ЧАСТЬ 2 →</a>
+  <a href="index.html" class="btn-back">← На главную</a>
 
   <!-- Contact -->
   <div class="contact">
@@ -337,9 +474,9 @@
     </div>
 
     <div class="modal-instruction">
-      <p><strong>В комментарии к платежу укажите:</strong></p>
+      <p><strong>В комментарии к платежу укажи:</strong></p>
       <div class="modal-comment" id="modalComment"></div>
-      <p style="margin-top:12px;">После оплаты пришлите скриншот в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю вас в закрытую группу.</p>
+      <p style="margin-top:12px;">После оплаты пришли скриншот в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю тебя в закрытую группу.</p>
     </div>
   </div>
 </div>

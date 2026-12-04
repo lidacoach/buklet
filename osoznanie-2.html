@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<title>Осознание, часть 2 - Total Emotional Cleaning · Жизнь в кайф | Лида Приходченко</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { color-scheme: light only; background-color: #FFF8F0 !important; }
+  :root {
+    --cream: #FFF8F0; --beige: #F5E6D3; --emerald: #50C878;
+    --deep-emerald: #2E8B57; --dark-teal: #008B8B; --sage: #9CAF88;
+    --terracotta: #E07A5F; --gold: #F4C542; --gold-dark: #C8A028;
+    --dark: #232A26; --mid: #323C35; --desc: #4B5C4E;
+    --subtle: #6E7D72; --white: #FFFFFF;
+  }
+  body {
+    font-family: 'Raleway', sans-serif;
+    background: var(--cream) !important; color: var(--dark) !important;
+    min-height: 100vh; overflow-x: hidden; position: relative;
+  }
+  body::before {
+    content: ''; position: fixed; width: 500px; height: 450px;
+    top: -100px; right: -100px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,139,139,0.15) 0%, transparent 70%);
+    filter: blur(80px); z-index: 0; pointer-events: none;
+  }
+  body::after {
+    content: ''; position: fixed; width: 400px; height: 400px;
+    bottom: -50px; left: -80px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(80,200,120,0.13) 0%, transparent 70%);
+    filter: blur(80px); z-index: 0; pointer-events: none;
+  }
+  .container {
+    max-width: 580px; margin: 0 auto; padding: 32px 24px 48px;
+    position: relative; z-index: 1;
+  }
+  .header {
+    text-align: center; padding: 24px 0 28px;
+    border-top: 1px solid rgba(80,200,120,0.4);
+  }
+  .school-name {
+    font-weight: 500; font-size: 12px; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--deep-emerald); margin-bottom: 8px;
+  }
+  .trainer-name {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 28px; color: var(--dark); margin-bottom: 4px;
+  }
+  .trainer-title {
+    font-weight: 300; font-size: 15px; color: var(--mid); margin-bottom: 20px;
+  }
+  .gold-line { width: 80px; height: 2px; background: var(--gold); margin: 0 auto; }
+
+  .step-marker {
+    text-align: center; font-weight: 500; font-size: 13px; letter-spacing: 2px;
+    color: #000; margin-top: 28px; text-transform: uppercase; font-weight: 700;
+  }
+  .course-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 36px; color: var(--dark-teal); text-align: center;
+    margin: 6px 0 4px; line-height: 1.2;
+  }
+  .course-program {
+    font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400;
+    font-size: 17px; color: var(--mid); text-align: center; margin-bottom: 28px;
+  }
+
+  .text-block {
+    font-size: 16px; line-height: 1.75; color: var(--dark); margin-bottom: 18px;
+  }
+  .text-block p { margin-bottom: 10px; }
+  .text-block.intro {
+    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-size: 19px; color: var(--dark-teal); line-height: 1.55;
+    margin-bottom: 22px; padding: 0 6px;
+  }
+  .divider {
+    width: 60px; height: 1px; background: var(--gold);
+    margin: 32px auto; opacity: 0.6;
+  }
+
+  .part-section {
+    background: rgba(255,255,255,0.7); border-radius: 16px;
+    padding: 26px 24px; margin: 24px 0;
+    border: 1px solid rgba(200,210,200,0.6);
+  }
+  .part-label {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 14px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold-dark); margin-bottom: 4px;
+  }
+  .part-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 26px; color: var(--dark); margin-bottom: 6px;
+  }
+  .part-start {
+    font-size: 16px; color: var(--deep-emerald); font-weight: 500;
+    margin-bottom: 18px;
+  }
+  .part-info {
+    font-size: 15px; line-height: 1.7; color: var(--desc);
+    margin-bottom: 18px;
+  }
+  .part-info p { margin-bottom: 6px; }
+
+  .tariffs-label {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 18px; color: var(--dark); margin: 18px 0 12px;
+  }
+
+  .pay-btn {
+    display: block; text-align: center; padding: 16px 20px;
+    border-radius: 12px; font-size: 15px; font-weight: 600;
+    text-decoration: none; margin-bottom: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    letter-spacing: 0.3px;
+    cursor: pointer; border: none; width: 100%;
+    font-family: 'Raleway', sans-serif;
+  }
+  .pay-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+  .pay-btn-1 { background: var(--sage); color: white; }
+  .pay-btn-2 { background: var(--dark-teal); color: white; }
+  .pay-btn-3 { background: var(--deep-emerald); color: white; font-size: 16px; }
+
+  .pay-info {
+    background: var(--beige); border-radius: 14px;
+    padding: 20px 22px; margin: 24px 0;
+    border: 2px solid var(--gold);
+    font-size: 15px; line-height: 1.7; color: var(--dark);
+  }
+  .pay-info p { margin-bottom: 8px; }
+  .pay-info strong { color: var(--deep-emerald); }
+
+  /* Modal */
+  .modal-overlay {
+    display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(35,42,38,0.7); z-index: 1000;
+    align-items: center; justify-content: center; padding: 16px;
+    backdrop-filter: blur(4px);
+  }
+  .modal-overlay.active { display: flex; }
+  .modal {
+    background: var(--cream); border-radius: 16px; max-width: 460px; width: 100%;
+    padding: 28px 26px; max-height: 90vh; overflow-y: auto;
+    border: 2px solid var(--gold);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  }
+  .modal-close {
+    float: right; background: none; border: none; font-size: 24px;
+    color: var(--desc); cursor: pointer; line-height: 1; padding: 0;
+    margin-top: -4px;
+  }
+  .modal-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 22px; color: var(--dark-teal); margin-bottom: 6px;
+  }
+  .modal-amount {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 32px; color: var(--deep-emerald); margin-bottom: 16px;
+  }
+  .modal-section {
+    margin-bottom: 14px; padding-bottom: 14px;
+    border-bottom: 1px solid rgba(200,210,200,0.6);
+  }
+  .modal-section:last-of-type { border-bottom: none; }
+  .modal-method {
+    font-weight: 600; font-size: 15px; color: var(--dark); margin-bottom: 6px;
+  }
+  .modal-detail {
+    font-size: 16px; color: var(--deep-emerald); font-family: 'Courier New', monospace;
+    word-break: break-all; padding: 8px 12px;
+    background: rgba(255,255,255,0.7); border-radius: 8px;
+    border: 1px solid rgba(200,210,200,0.5);
+  }
+  .modal-instruction {
+    font-size: 14px; line-height: 1.6; color: var(--desc);
+    margin-top: 16px; padding: 14px;
+    background: rgba(80,200,120,0.08); border-radius: 10px;
+  }
+  .modal-instruction strong { color: var(--deep-emerald); }
+  .modal-comment {
+    font-size: 14px; color: var(--mid); margin-top: 8px;
+    font-style: italic;
+  }
+
+  .contact {
+    text-align: center; padding-top: 24px; margin-top: 28px;
+    border-top: 1px solid rgba(244,197,66,0.35);
+  }
+  .contact-item { font-size: 16px; color: var(--dark); margin-bottom: 6px; }
+  .contact-link { font-size: 16px; color: var(--deep-emerald); text-decoration: none; }
+  .contact-link:hover { text-decoration: underline; }
+
+  .footer {
+    text-align: center; margin-top: 32px; padding-top: 18px;
+    border-top: 1px solid rgba(80,200,120,0.35);
+  }
+  .footer-text {
+    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-size: 17px; color: var(--deep-emerald);
+  }
+
+  @media (max-width: 480px) {
+    .container { padding: 24px 16px 40px; }
+    .course-title { font-size: 30px; }
+    .part-title { font-size: 22px; }
+    .part-section { padding: 22px 18px; }
+    .modal { padding: 24px 20px; }
+  }
+  .header .trainer-name { }
+  .section-header { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; }
+  .section-accent { width: 5px; height: 26px; border-radius: 3px; flex-shrink: 0; background: var(--dark-teal); }
+  .section-title-h { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 23px; color: var(--dark); line-height: 1.25; }
+  .quiet-list { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; color: var(--dark-teal); line-height: 1.5; }
+  .accent-line { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 22px; color: var(--deep-emerald); letter-spacing: 1px; }
+  .no-list { font-weight: 500; color: var(--deep-emerald); }
+  .block-label { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-dark); margin: 26px 0 10px; }
+  .skill-card { background: rgba(255,255,255,0.75); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; border: 1px solid rgba(200,210,200,0.5); }
+  .skill-card.extra { background: rgba(244,197,66,0.07); }
+  .skill-title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; color: var(--deep-emerald); margin-bottom: 6px; line-height: 1.3; }
+  .skill-desc { font-size: 15px; color: var(--desc); line-height: 1.7; }
+  .skill-desc p { margin-bottom: 4px; }
+  .dot-list { list-style: none; margin: 0 0 12px; padding: 0; }
+  .dot-list li { position: relative; padding-left: 20px; margin-bottom: 8px; }
+  .dot-list li::before { content: "•"; position: absolute; left: 4px; color: var(--gold); }
+  .triad { text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 19px; line-height: 1.5; color: var(--dark-teal); margin: 22px 0; }
+  .triad b { color: var(--deep-emerald); }
+  .leader { text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; color: var(--mid); margin: 18px 0; }
+  .btn-next { display: block; text-align: center; padding: 15px 20px; border-radius: 12px; font-size: 15px; font-weight: 600; text-decoration: none; margin: 14px 0 10px; border: 2px solid var(--dark-teal); color: var(--dark-teal); letter-spacing: 0.3px; }
+  .btn-back { display: block; text-align: center; padding: 13px 20px; border-radius: 12px; font-size: 14px; text-decoration: none; color: var(--mid); border: 1px solid rgba(200,210,200,0.8); margin-bottom: 10px; }
+  .cta { text-align: center; font-size: 16px; line-height: 1.7; margin: 18px 0; }
+  .q-accent li { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; line-height: 1.4; color: var(--deep-emerald); }
+  .step-word { font-weight: 700; color: #000; }
+  .part-badge { display: block; width: fit-content; margin: 12px auto 0; padding: 6px 22px; border: 2px solid var(--gold); border-radius: 30px; font-family: 'Raleway', sans-serif; font-style: normal; font-weight: 700; font-size: 16px; letter-spacing: 2px; text-transform: uppercase; color: var(--deep-emerald); background: rgba(244,197,66,0.12); }
+  .part-sub { display: block; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <div class="school-name">Школа Осознанного Творения</div>
+    <div class="trainer-name">Лида Приходченко</div>
+    <div class="trainer-title">Медиатор по моделированию радостного настоящего, трансформационный тренер</div>
+    <div class="gold-line"></div>
+  </div>
+
+  <div class="step-marker">Вторая ступень</div>
+  <div class="course-title">Осознание</div>
+  <div class="course-program">Курс «Total Emotional Cleaning · Жизнь в кайф»<span class="part-badge">Часть вторая</span><span class="part-sub">От силы мысли к могуществу.</span></div>
+
+  <div class="text-block intro">
+    А что, если ты до сих пор пытаешься изменить то, что уже создала?
+  </div>
+
+  <div class="text-block">
+    <p class="quiet-list">Обстоятельства, которые тебе не нравятся.<br>Отношения, которые хочется изменить.<br>События, которые вызывают неприятные эмоции.</p>
+    <p>Ты реагируешь, анализируешь, ищешь решения, пытаешься что-то исправить.</p>
+    <p>А что, если самое интересное происходит ещё до того, как появляется то, на что ты реагируешь?</p>
+    <ul class="dot-list q-accent">
+      <li>Где находится тот самый момент творения?</li>
+      <li>Что стоит за твоими мыслями, эмоциями, решениями и восприятием?</li>
+      <li>И кто Ты, если посмотреть за пределы всего этого?</li>
+    </ul>
+    <p>Именно туда мы отправимся во второй части ступени «Осознание».</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">От инструментов творения к источнику творения</div>
+  </div>
+  <div class="text-block">
+    <p>В первой части мы знакомились с устройством реальности, исследовали частотное взаимодействие с ней, учились управлять своим вниманием, выбирать внутренние состояния и взаимодействовать с желаемым в моменте СЕЙЧАС.</p>
+    <p>Во второй части мы погружаемся глубже.</p>
+    <p>Всё то, что раньше исследовали отдельными фрагментами, начинает складываться в единую картину.</p>
+    <p>Мы будем исследовать многомерность, природу времени, память, различные варианты реальности и то, что стоит за привычным представлением о собственной личности.</p>
+    <p class="quiet-list">Что, если прошлое и будущее - не точки на временной линии, а разные частоты, с которыми можно взаимодействовать в настоящем?<br>Что, если твоя личность - не единственное проявление Тебя?<br>Что, если для творения необязательно усиливать мысль, увеличивать количество усилий и совершенствовать техники?</p>
+    <p>А гораздо интереснее исследовать состояние «Я ЕСТЬ».</p>
+    <p>Не принимать готовые ответы на веру, а знакомиться с этой моделью реальности через собственные наблюдения и практический опыт.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Чему посвящена вторая часть?</div>
+  </div>
+  <div class="text-block"><p>Трём ключевым направлениям исследования:</p></div>
+  <div class="skill-card extra">
+    <div class="skill-title">Внутреннее зеркало.</div>
+    <div class="skill-desc">
+      <p>Исследуем внешнюю реальность как отражение своего внутреннего состояния. Переносим внимание с попыток изменить отражение на то, что сами транслируем.</p>
+    </div>
+  </div>
+  <div class="skill-card extra">
+    <div class="skill-title">Момент творения.</div>
+    <div class="skill-desc">
+      <p>Учимся замечать не только то, что уже произошло, но и собственное участие в формировании переживаемого опыта.</p>
+    </div>
+  </div>
+  <div class="skill-card extra">
+    <div class="skill-title">От силы мысли к могуществу.</div>
+    <div class="skill-desc">
+      <p>Исследуем разницу между попыткой создать желаемое усилием мысли и возможностью взаимодействовать с желаемым через состояние «Я ЕСТЬ».</p>
+    </div>
+  </div>
+
+  <div class="triad"><b>12 занятий. 12 навыков.</b><br>Один увлекательный процесс исследования Себя.</div>
+
+  <div class="block-label">3-й блок</div>
+  <div class="skill-card">
+    <div class="skill-title">1. Смотреть на Себя со стороны.</div>
+    <div class="skill-desc">
+      <p>Учимся наблюдать за собственной личностью, замечать, где мы действительно выбираем, а где действуем по привычному шаблону.</p>
+      <p>Открываем возможность увидеть Себя из совершенно другой точки восприятия.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">2. Смотреть кино своей другой жизни.</div>
+    <div class="skill-desc">
+      <p>А какой была бы твоя жизнь, если бы когда-то ты сделала другой выбор?</p>
+      <p>Возвращаемся к одной из жизненных развилок и исследуем альтернативный путь, знакомясь с другой возможной версией Себя.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">3. Замедляться перед шагом.</div>
+    <div class="skill-desc">
+      <p>Что, если решение рождается не из напряжения, а из состояния, в котором тебе хорошо?</p>
+      <p>Учимся останавливаться, замечать красоту момента и совершать следующий шаг без спешки и внутренней борьбы.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">4. Узнавать Себя в том, что видишь.</div>
+    <div class="skill-desc">
+      <p>Исследуем восприятие мира за пределами привычного разделения на «Я» и «Всё остальное».</p>
+      <p>Через простые наблюдения за природой, дыханием и окружающим пространством знакомимся с новым способом ощущать Себя.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">5. Готовить событие из вибраций.</div>
+    <div class="skill-desc">
+      <p>Учимся вплетать желаемое в свой сегодняшний день, исследуя ощущения, мысли и состояние, соответствующие тому, что хочется проживать.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">6. Транслировать Себя миру.</div>
+    <div class="skill-desc">
+      <p>Вместо того чтобы постоянно интересоваться тем, как мир воспринимает тебя, начинаем задавать другой вопрос:</p>
+      <p>«Что Я, Творец, показываю своему зеркалу прямо сейчас?»</p>
+      <p>Исследуем возможность самостоятельно выбирать то, что транслируем в окружающий мир.</p>
+    </div>
+  </div>
+
+  <div class="block-label">4-й блок</div>
+  <div class="skill-card">
+    <div class="skill-title">1. Создавать яркие моменты своей жизни.</div>
+    <div class="skill-desc">
+      <p>Не ждать праздников, путешествий и особенных событий, чтобы почувствовать радость.</p>
+      <p>Учимся самостоятельно создавать в обычном дне моменты, которые хочется запомнить.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">2. Воспринимать всё внутри Себя.</div>
+    <div class="skill-desc">
+      <p>Исследуем восприятие, в котором происходящее становится частью собственного внутреннего опыта.</p>
+      <p>Учимся смотреть на жизнь из новой точки и замечать свою роль в том, как её проживаем.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">3. Разгонять мысль до восторга.</div>
+    <div class="skill-desc">
+      <p>А нравятся ли тебе твои собственные мысли?</p>
+      <p>Учимся превращать мыслительный процесс в источник удовольствия, развивая выбранную мысль до состояния восторга, не торопясь получить внешний результат.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">4. Проявлять без ожидания.</div>
+    <div class="skill-desc">
+      <p>Исследуем взаимосвязь ощущений, наблюдения и отражения.</p>
+      <p>Практикуем способность наслаждаться выбранным состоянием, не проверяя постоянно, когда и в какой форме появится желаемое.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">5. Настраивать ощущение тела.</div>
+    <div class="skill-desc">
+      <p>Исследуем взаимодействие внимания, восприятия и телесных ощущений через состояние «У меня это уже есть».</p>
+      <p>Это не практика лечения, а исследование возможностей осознанного взаимодействия с ощущениями собственного тела.</p>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-title">6. Настраиваться на свой звук.</div>
+    <div class="skill-desc">
+      <p>По-новому исследуем время и память, знакомимся с понятием вибрационного имени.</p>
+      <p>Осваиваем ещё один инструмент возвращения к Себе и замечаем скрытые убеждения, которые незаметно влияют на наше настроение.</p>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Как эти навыки могут проявляться в твоей обычной жизни?</div>
+  </div>
+  <div class="text-block">
+    <p class="quiet-list">Представь…</p>
+    <ul class="dot-list">
+      <li>Ты просыпаешься без настроения и вместо привычного раздражения начинаешь с интересом исследовать, какое скрытое «нужно» стоит за твоим состоянием.</li>
+      <li>Тебе предстоит принять решение, но вместо того, чтобы часами метаться между вариантами, ты позволяешь себе замедлиться, почувствовать красоту момента и сделать следующий шаг.</li>
+      <li>Посреди самого обыкновенного дня ты создаёшь момент, который приносит тебе столько удовольствия, что хочется вспоминать его завтра.</li>
+      <li>Ты замечаешь нежелаемое, но вместо того, чтобы отдавать ему всё своё внимание, выбираешь другое направление.</li>
+      <li>Ты думаешь - и тебе нравится то, о чём ты думаешь.</li>
+    </ul>
+    <p>Ты улыбаешься не потому, что произошло что-то особенное.<br>А потому, что тебе хорошо быть Собой.</p>
+    <p>Именно такие маленькие, повседневные изменения становятся практикой жизни Творца.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Как проходит обучение?</div>
+  </div>
+  <div class="part-section">
+    <div class="part-label">Часть 2</div>
+    <div class="part-title">12 вебинаров</div>
+    <div class="part-info">
+      <p>· 12 вебинаров: 6 занятий 3-го блока и 6 занятий 4-го блока.</p>
+      <p>· Вебинары доступны в записи.</p>
+      <p>· После каждого занятия практические задания для самостоятельного исследования.</p>
+      <p>· На освоение одного навыка рекомендуется выделять одну или две недели.</p>
+      <p>· Занятия выстроены последовательно: каждый освоенный навык создаёт основу для следующего.</p>
+      <p style="margin-top:10px;">Тебе не нужно создавать особенные условия для практики.</p>
+      <p>Твоё утро, прогулка, разговор, взгляд в зеркало, принятие решения и даже самая обычная чашка чая могут стать пространством для исследования.</p>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Для кого эта часть курса?</div>
+  </div>
+  <div class="text-block">
+    <ul class="dot-list">
+      <li>Для тех, кто уже познакомился с инструментами творения и хочет понять, что стоит за ними.</li>
+      <li>Для тех, кто знает многое, но замечает, что в повседневной жизни продолжает реагировать по привычке.</li>
+      <li>Для тех, кому интересно исследовать природу собственного сознания и многомерность реальности.</li>
+      <li>Для тех, кто хочет перейти от отдельных практик к более целостному способу проживания жизни.</li>
+    </ul>
+    <p>Рекомендую проходить эту часть после 1-й части ступени «Осознание», поскольку она опирается на уже знакомые инструменты и навыки.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">В чём разница между тем, кто знает о творении, и тем, кто живёт Творцом?</div>
+  </div>
+  <div class="text-block">
+    <p>Первый знает, как устроена предложенная модель реальности, но, сталкиваясь с обстоятельствами, всё ещё может говорить:</p>
+    <p class="accent-line" style="font-size:20px;">«Да, я всё понимаю, НО…»</p>
+    <p>И за этим маленьким «но» часто скрывается целая система привычных убеждений и ограничений.</p>
+    <p>Второй тренирует способность не жить по умолчанию.<br>Он замечает, выбирает, переключается, исследует и творит.</p>
+    <p>И постепенно сам процесс жизни становится источником удовольствия.</p>
+    <p>Возможно, могущество - это вовсе не способность заставить мир подчиниться твоим желаниям.<br>А свобода выбирать, из какого состояния ты проживаешь свою жизнь.</p>
+    <p class="quiet-list">Когда тебе нравятся твои мысли.<br>Когда тебе интересно наблюдать за собой.<br>Когда тебе хочется улыбаться.<br>Когда внутри - спокойная радость.</p>
+    <p>Не потому, что ты наконец-то всё получила.<br>А потому, что тебе нравится сам процесс творения.</p>
+  </div>
+
+  <div class="triad">
+    <b>Пробуждение</b> - осознать Себя Автором своей жизни.<br>
+    <b>Осознание. Часть первая</b> - исследовать устройство реальности и освоить инструменты её творения.<br>
+    <b>Осознание. Часть вторая</b> - обнаружить Себя как источник творения.<br>
+    <b>Жизнь в кайф</b> - наслаждаться самим процессом творения и удовольствием от того, что Ты ЕСТЬ.
+  </div>
+
+  <div class="text-block intro" style="text-align:center;">Приглашаю тебя продолжить это удивительное исследование.</div>
+
+  <div class="part-section">
+    <div class="part-label">Оплата</div>
+    <button class="pay-btn pay-btn-2" onclick="openPayment('Вторая часть курса', 539, 'Осознание - Часть 2')">
+      ОПЛАТИТЬ ВТОРУЮ ЧАСТЬ КУРСА - $539
+    </button>
+    <button class="pay-btn pay-btn-3" onclick="openPayment('Весь курс', 980, 'Осознание - весь курс')">
+      ОПЛАТИТЬ ВЕСЬ КУРС - $980
+    </button>
+  </div>
+
+  <div class="part-section" style="background: rgba(244,197,66,0.06);">
+    <div class="part-label" style="color: var(--gold-dark);">Возможность апгрейда</div>
+    <div class="part-info" style="margin-bottom: 0;">
+      <p>При оплате сразу за первую и вторую части скидка 98 долларов.</p>
+    </div>
+  </div>
+
+  <div class="pay-info">
+    <p><strong>После оплаты:</strong></p>
+    <p>Пришли скриншот оплаты в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю тебя в закрытую группу.</p>
+  </div>
+
+  <a href="https://t.me/lidacoach" target="_blank" class="btn-next">НАПИСАТЬ МНЕ В TELEGRAM</a>
+  <a href="osoznanie.html" class="btn-back">← Часть 1</a>
+  <a href="index.html" class="btn-back">← На главную</a>
+
+  <!-- Contact -->
+  <div class="contact">
+    <div class="contact-item">Telegram: <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a></div>
+    <div class="contact-item">Facebook: @lidacoach</div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-text">Для женщин, которые возвращаются к Себе</div>
+  </div>
+
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="paymentModal" onclick="if(event.target===this) closeModal()">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div class="modal-title" id="modalTitle">Оплата</div>
+    <div class="modal-amount" id="modalAmount">$0</div>
+
+    <div class="modal-section">
+      <div class="modal-method">Zelle</div>
+      <div class="modal-detail">9166942111</div>
+    </div>
+
+    <div class="modal-instruction">
+      <p><strong>В комментарии к платежу укажи:</strong></p>
+      <div class="modal-comment" id="modalComment"></div>
+      <p style="margin-top:12px;">После оплаты пришли скриншот в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю тебя в закрытую группу.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openPayment(label, amount, comment) {
+    document.getElementById('modalTitle').textContent = 'Оплата: ' + label;
+    document.getElementById('modalAmount').textContent = '$' + amount;
+    document.getElementById('modalComment').textContent = '«' + comment + '»';
+    document.getElementById('paymentModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('paymentModal').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeModal();
+  });
+</script>
+</body>
+</html>
