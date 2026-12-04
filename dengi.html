@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<title>Прогулка по вибрациям денег | Лида Приходченко</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { color-scheme: light only; background-color: #FFF8F0 !important; }
+  :root {
+    --cream: #FFF8F0; --beige: #F5E6D3; --emerald: #50C878;
+    --deep-emerald: #2E8B57; --dark-teal: #008B8B; --sage: #9CAF88;
+    --terracotta: #E07A5F; --gold: #F4C542; --gold-dark: #C8A028;
+    --dark: #232A26; --mid: #323C35; --desc: #4B5C4E;
+    --subtle: #6E7D72; --white: #FFFFFF;
+  }
+  body {
+    font-family: 'Raleway', sans-serif;
+    background: var(--cream) !important; color: var(--dark) !important;
+    min-height: 100vh; overflow-x: hidden; position: relative;
+  }
+  body::before {
+    content: ''; position: fixed; width: 500px; height: 450px;
+    top: -100px; right: -100px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,139,139,0.15) 0%, transparent 70%);
+    filter: blur(80px); z-index: 0; pointer-events: none;
+  }
+  body::after {
+    content: ''; position: fixed; width: 400px; height: 400px;
+    bottom: -50px; left: -80px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(80,200,120,0.13) 0%, transparent 70%);
+    filter: blur(80px); z-index: 0; pointer-events: none;
+  }
+  .container {
+    max-width: 580px; margin: 0 auto; padding: 32px 24px 48px;
+    position: relative; z-index: 1;
+  }
+  .header {
+    text-align: center; padding: 24px 0 28px;
+    border-top: 1px solid rgba(80,200,120,0.4);
+  }
+  .school-name {
+    font-weight: 500; font-size: 12px; letter-spacing: 3px;
+    text-transform: uppercase; color: var(--deep-emerald); margin-bottom: 8px;
+  }
+  .trainer-name {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 28px; color: var(--dark); margin-bottom: 4px;
+  }
+  .trainer-title {
+    font-weight: 300; font-size: 15px; color: var(--mid); margin-bottom: 20px;
+  }
+  .gold-line { width: 80px; height: 2px; background: var(--gold); margin: 0 auto; }
+
+  .step-marker {
+    text-align: center; font-weight: 500; font-size: 13px; letter-spacing: 2px;
+    color: #000; margin-top: 28px; text-transform: uppercase; font-weight: 700;
+  }
+  .course-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 36px; color: var(--dark-teal); text-align: center;
+    margin: 6px 0 4px; line-height: 1.2;
+  }
+  .course-program {
+    font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400;
+    font-size: 17px; color: var(--mid); text-align: center; margin-bottom: 28px;
+  }
+
+  .text-block {
+    font-size: 16px; line-height: 1.75; color: var(--dark); margin-bottom: 18px;
+  }
+  .text-block p { margin-bottom: 10px; }
+  .text-block.intro {
+    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-size: 19px; color: var(--dark-teal); line-height: 1.55;
+    margin-bottom: 22px; padding: 0 6px;
+  }
+  .divider {
+    width: 60px; height: 1px; background: var(--gold);
+    margin: 32px auto; opacity: 0.6;
+  }
+
+  .part-section {
+    background: rgba(255,255,255,0.7); border-radius: 16px;
+    padding: 26px 24px; margin: 24px 0;
+    border: 1px solid rgba(200,210,200,0.6);
+  }
+  .part-label {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 14px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold-dark); margin-bottom: 4px;
+  }
+  .part-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 26px; color: var(--dark); margin-bottom: 6px;
+  }
+  .part-start {
+    font-size: 16px; color: var(--deep-emerald); font-weight: 500;
+    margin-bottom: 18px;
+  }
+  .part-info {
+    font-size: 15px; line-height: 1.7; color: var(--desc);
+    margin-bottom: 18px;
+  }
+  .part-info p { margin-bottom: 6px; }
+
+  .tariffs-label {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 18px; color: var(--dark); margin: 18px 0 12px;
+  }
+
+  .pay-btn {
+    display: block; text-align: center; padding: 16px 20px;
+    border-radius: 12px; font-size: 15px; font-weight: 600;
+    text-decoration: none; margin-bottom: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    letter-spacing: 0.3px;
+    cursor: pointer; border: none; width: 100%;
+    font-family: 'Raleway', sans-serif;
+  }
+  .pay-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+  .pay-btn-1 { background: var(--sage); color: white; }
+  .pay-btn-2 { background: var(--dark-teal); color: white; }
+  .pay-btn-3 { background: var(--deep-emerald); color: white; font-size: 16px; }
+
+  .pay-info {
+    background: var(--beige); border-radius: 14px;
+    padding: 20px 22px; margin: 24px 0;
+    border: 2px solid var(--gold);
+    font-size: 15px; line-height: 1.7; color: var(--dark);
+  }
+  .pay-info p { margin-bottom: 8px; }
+  .pay-info strong { color: var(--deep-emerald); }
+
+  /* Modal */
+  .modal-overlay {
+    display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(35,42,38,0.7); z-index: 1000;
+    align-items: center; justify-content: center; padding: 16px;
+    backdrop-filter: blur(4px);
+  }
+  .modal-overlay.active { display: flex; }
+  .modal {
+    background: var(--cream); border-radius: 16px; max-width: 460px; width: 100%;
+    padding: 28px 26px; max-height: 90vh; overflow-y: auto;
+    border: 2px solid var(--gold);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+  }
+  .modal-close {
+    float: right; background: none; border: none; font-size: 24px;
+    color: var(--desc); cursor: pointer; line-height: 1; padding: 0;
+    margin-top: -4px;
+  }
+  .modal-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 22px; color: var(--dark-teal); margin-bottom: 6px;
+  }
+  .modal-amount {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 32px; color: var(--deep-emerald); margin-bottom: 16px;
+  }
+  .modal-section {
+    margin-bottom: 14px; padding-bottom: 14px;
+    border-bottom: 1px solid rgba(200,210,200,0.6);
+  }
+  .modal-section:last-of-type { border-bottom: none; }
+  .modal-method {
+    font-weight: 600; font-size: 15px; color: var(--dark); margin-bottom: 6px;
+  }
+  .modal-detail {
+    font-size: 16px; color: var(--deep-emerald); font-family: 'Courier New', monospace;
+    word-break: break-all; padding: 8px 12px;
+    background: rgba(255,255,255,0.7); border-radius: 8px;
+    border: 1px solid rgba(200,210,200,0.5);
+  }
+  .modal-instruction {
+    font-size: 14px; line-height: 1.6; color: var(--desc);
+    margin-top: 16px; padding: 14px;
+    background: rgba(80,200,120,0.08); border-radius: 10px;
+  }
+  .modal-instruction strong { color: var(--deep-emerald); }
+  .modal-comment {
+    font-size: 14px; color: var(--mid); margin-top: 8px;
+    font-style: italic;
+  }
+
+  .contact {
+    text-align: center; padding-top: 24px; margin-top: 28px;
+    border-top: 1px solid rgba(244,197,66,0.35);
+  }
+  .contact-item { font-size: 16px; color: var(--dark); margin-bottom: 6px; }
+  .contact-link { font-size: 16px; color: var(--deep-emerald); text-decoration: none; }
+  .contact-link:hover { text-decoration: underline; }
+
+  .footer {
+    text-align: center; margin-top: 32px; padding-top: 18px;
+    border-top: 1px solid rgba(80,200,120,0.35);
+  }
+  .footer-text {
+    font-family: 'Cormorant Garamond', serif; font-style: italic;
+    font-size: 17px; color: var(--deep-emerald);
+  }
+
+  @media (max-width: 480px) {
+    .container { padding: 24px 16px 40px; }
+    .course-title { font-size: 30px; }
+    .part-title { font-size: 22px; }
+    .part-section { padding: 22px 18px; }
+    .modal { padding: 24px 20px; }
+  }
+  .header .trainer-name { }
+  .section-header { display: flex; align-items: center; gap: 12px; margin: 32px 0 16px; }
+  .section-accent { width: 5px; height: 26px; border-radius: 3px; flex-shrink: 0; background: var(--dark-teal); }
+  .section-title-h { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 23px; color: var(--dark); line-height: 1.25; }
+  .quiet-list { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; color: var(--dark-teal); line-height: 1.5; }
+  .accent-line { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 22px; color: var(--deep-emerald); letter-spacing: 1px; }
+  .no-list { font-weight: 500; color: var(--deep-emerald); }
+  .block-label { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-dark); margin: 26px 0 10px; }
+  .skill-card { background: rgba(255,255,255,0.75); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; border: 1px solid rgba(200,210,200,0.5); }
+  .skill-card.extra { background: rgba(244,197,66,0.07); }
+  .skill-title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; color: var(--deep-emerald); margin-bottom: 6px; line-height: 1.3; }
+  .skill-desc { font-size: 15px; color: var(--desc); line-height: 1.7; }
+  .skill-desc p { margin-bottom: 4px; }
+  .dot-list { list-style: none; margin: 0 0 12px; padding: 0; }
+  .dot-list li { position: relative; padding-left: 20px; margin-bottom: 8px; }
+  .dot-list li::before { content: "•"; position: absolute; left: 4px; color: var(--gold); }
+  .triad { text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 19px; line-height: 1.5; color: var(--dark-teal); margin: 22px 0; }
+  .triad b { color: var(--deep-emerald); }
+  .leader { text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; color: var(--mid); margin: 18px 0; }
+  .btn-next { display: block; text-align: center; padding: 15px 20px; border-radius: 12px; font-size: 15px; font-weight: 600; text-decoration: none; margin: 14px 0 10px; border: 2px solid var(--dark-teal); color: var(--dark-teal); letter-spacing: 0.3px; }
+  .btn-back { display: block; text-align: center; padding: 13px 20px; border-radius: 12px; font-size: 14px; text-decoration: none; color: var(--mid); border: 1px solid rgba(200,210,200,0.8); margin-bottom: 10px; }
+  .cta { text-align: center; font-size: 16px; line-height: 1.7; margin: 18px 0; }
+  .step-word { font-weight: 700; color: #000; }
+  .part-badge { display: block; width: fit-content; margin: 12px auto 0; padding: 6px 22px; border: 2px solid var(--gold); border-radius: 30px; font-family: 'Raleway', sans-serif; font-style: normal; font-weight: 700; font-size: 16px; letter-spacing: 2px; text-transform: uppercase; color: var(--deep-emerald); background: rgba(244,197,66,0.12); }
+  .part-sub { display: block; margin-top: 8px; }
+  .q-list { list-style: none; margin: 0 0 12px; padding: 0; }
+  .q-list li { position: relative; padding-left: 22px; margin-bottom: 6px; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; line-height: 1.4; color: var(--deep-emerald); }
+  .q-list li::before { content: "•"; position: absolute; left: 4px; color: var(--gold); }
+  .star-list { list-style: none; margin: 0 0 12px; padding: 0; }
+  .star-list li { position: relative; padding-left: 24px; margin-bottom: 9px; }
+  .star-list li::before { content: "✦"; position: absolute; left: 2px; color: var(--gold); }
+  .big-phrase { text-align: center; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 26px; letter-spacing: 1.5px; color: var(--deep-emerald); margin: 18px 0; }
+  .intent { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; line-height: 1.45; color: var(--dark-teal); margin-bottom: 10px; }
+  .price-line { text-align: center; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 26px; color: var(--deep-emerald); margin: 6px 0 4px; }
+  .trainer-role { display: block; margin-top: 8px; }
+  .q-black li { color: #000; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <div class="school-name">Школа Осознанного Творения</div>
+    <div class="trainer-name">Лида Приходченко</div>
+    <div class="trainer-title">Медиатор по моделированию радостного настоящего,<span class="trainer-role">трансформационный тренер</span></div>
+    <div class="gold-line"></div>
+  </div>
+
+  <div class="step-marker">Мини-курс · 21 день</div>
+  <div class="course-title">Прогулка по вибрациям денег</div>
+
+  <div class="text-block intro" style="color:#000;">
+    А что, если деньги - это не только про то, сколько ты зарабатываешь, но и про то, сколько ты себе позволяешь?
+  </div>
+
+  <div class="text-block">
+    <p class="quiet-list" style="color:#000;">Позволяешь получать.<br>Позволяешь желать.<br>Позволяешь наслаждаться.<br>Позволяешь рассматривать возможности, которые раньше казались тебе недоступными.</p>
+  </div>
+
+  <div class="text-block">
+    <p>Замечала ли ты, какие чувства возникают у тебя, когда ты думаешь о деньгах?</p>
+    <ul class="q-list q-black">
+      <li>Когда оплачиваешь покупки?</li>
+      <li>Когда получаешь деньги?</li>
+      <li>Когда видишь то, что очень хочется иметь?</li>
+      <li>Когда представляешь жизнь, в которой можешь позволить себе гораздо больше?</li>
+    </ul>
+    <p>Что внутри тебя звучит чаще: «Мне это доступно» или «Я не могу себе этого позволить»?</p>
+  </div>
+
+  <div class="text-block">
+    <p>Я приглашаю тебя в увлекательное путешествие - 21 день исследования Себя в теме денег.</p>
+    <p class="no-list" style="color:#000;">Не марафон по достижению финансовых целей.<br>Не очередная попытка заставить себя мыслить позитивно.<br>Не погоня за результатом.</p>
+    <p>А прогулка, в которой ты будешь исследовать свои отношения с деньгами через чувства, эмоции, убеждения и внутренние состояния.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">О чём эта прогулка?</div>
+  </div>
+  <div class="text-block">
+    <p>В основе мини-курса - концепция высоких и низких вибраций, частотного взаимодействия с реальностью и 5D-мышления, в котором мы выходим за пределы привычных оценок «хорошо» и «плохо» и учимся слышать себя через свои чувства.</p>
+    <p>Шаг за шагом ты будешь исследовать собственное позволение в теме денег, замечать внутреннее сопротивление и знакомиться с новым для себя состоянием:</p>
+    <div class="big-phrase">«МНЕ ЭТО ДОСТУПНО»</div>
+    <p>Не просто повторять эту фразу, а исследовать, каково это - действительно так чувствовать.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Что ты будешь практиковать в течение 21 дня?</div>
+  </div>
+  <div class="text-block">
+    <ul class="star-list">
+      <li>Замечать свои автоматические реакции в теме денег.</li>
+      <li>Исследовать убеждения, которые ограничивают твоё позволение.</li>
+      <li>Переключать внимание с обстоятельств на желаемое внутреннее состояние.</li>
+      <li>Получать удовольствие от процесса, а не только от достижения результата.</li>
+      <li>Формировать привычку воспринимать изобилие как естественное для себя состояние.</li>
+      <li>Слышать себя изнутри и замечать новые возможности.</li>
+    </ul>
+    <p>Главная задача этой прогулки - натренировать способность возвращаться к желаемому внутреннему состоянию, не позволяя внешним обстоятельствам полностью определять твоё самочувствие.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">Как проходит мини-курс?</div>
+  </div>
+  <div class="text-block">
+    <p>Я создала для тебя Telegram-бота, который будет сопровождать тебя на протяжении 21 дня.</p>
+    <ul class="dot-list">
+      <li>Каждый день ты будешь получать короткие аудиосообщения продолжительностью до 3 минут.</li>
+      <li>Простые практические задания, которые легко встроить в повседневную жизнь.</li>
+      <li>Вопросы для вечерней рефлексии, помогающие замечать свои внутренние изменения.</li>
+      <li>Возможность начать в любой удобный день и проходить практики в своём темпе.</li>
+    </ul>
+    <p>Рекомендую двигаться последовательно, шаг за шагом, позволяя каждому новому открытию стать частью твоего опыта.</p>
+    <p>Тебе не нужно выделять несколько часов в день на обучение. Сама твоя повседневная жизнь станет пространством для исследования.</p>
+  </div>
+
+  <div class="section-header">
+    <div class="section-accent"></div>
+    <div class="section-title-h">С каким намерением можно отправиться в эту прогулку?</div>
+  </div>
+  <div class="text-block">
+    <p class="intent">«Я намереваюсь исследовать, каково это - чувствовать себя изобильной».</p>
+    <p class="intent">«Я позволяю себе с удовольствием принимать деньги - от самых маленьких до самых крупных сумм».</p>
+    <p class="intent">«Я намереваюсь замечать возможности, которые раньше не замечала».</p>
+    <p class="intent">«Я позволяю себе наслаждаться процессом, не дожидаясь результата».</p>
+  </div>
+
+  <div class="text-block">
+    <p>Представь, каково это - думать о деньгах не из состояния тревоги, нехватки или необходимости, а из состояния удовольствия, интереса и предвкушения.</p>
+    <p>Не ждать, когда появится больше денег, чтобы позволить себе почувствовать изобилие.<br>А начать знакомиться с этим состоянием уже сейчас.</p>
+    <p>Возможно, самое интересное открытие этой прогулки будет не о деньгах, а о том, сколько всего ты можешь себе позволить.</p>
+  </div>
+
+  <div class="part-section">
+    <div class="part-label">Стоимость и участие</div>
+    <div class="price-line">21 день практики - $44</div>
+    <div class="part-info" style="text-align:center;"><p>Начать можно в любой момент.</p></div>
+    <button class="pay-btn pay-btn-2" onclick="openPayment('Прогулка по вибрациям денег', 44, 'Прогулка по вибрациям денег')">ОПЛАТИТЬ - $44</button>
+  </div>
+
+  <div class="pay-info">
+    <p><strong>После оплаты:</strong></p>
+    <p>Пришли скриншот оплаты в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я пришлю тебе ссылку на Telegram-бота.</p>
+  </div>
+
+  <div class="text-block cta">
+    <p>Приглашаю тебя на прогулку, в которой мы будем не гнаться за деньгами, а исследовать удовольствие от взаимодействия с ними.</p>
+    <p><b>С любопытством, с лёгкостью и в кайф.</b></p>
+  </div>
+
+  <div class="text-block" style="text-align:center;">
+    <p>P.S. По всем вопросам обращаться в личные сообщения Telegram.</p>
+  </div>
+
+  <a href="https://t.me/lidacoach" target="_blank" class="btn-next">НАПИСАТЬ МНЕ В TELEGRAM</a>
+  <a href="index.html" class="btn-back">← На главную</a>
+
+  <!-- Contact -->
+  <div class="contact">
+    <div class="contact-item">Telegram: <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a></div>
+    <div class="contact-item">Facebook: @lidacoach</div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-text">Для тех, кто готов нарушить привычный сценарий</div>
+  </div>
+
+</div>
+
+<!-- Modal -->
+<div class="modal-overlay" id="paymentModal" onclick="if(event.target===this) closeModal()">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div class="modal-title" id="modalTitle">Оплата</div>
+    <div class="modal-amount" id="modalAmount">$0</div>
+
+    <div class="modal-section">
+      <div class="modal-method">Zelle</div>
+      <div class="modal-detail">9166942111</div>
+    </div>
+
+    <div class="modal-section">
+      <div class="modal-method">PayPal</div>
+      <div class="modal-detail">lidacoach@gmail.com</div>
+    </div>
+
+    <div class="modal-instruction">
+      <p><strong>В комментарии к платежу укажи:</strong></p>
+      <div class="modal-comment" id="modalComment"></div>
+      <p style="margin-top:12px;">После оплаты пришли скриншот в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я пришлю тебе ссылку на Telegram-бота.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openPayment(label, amount, comment) {
+    document.getElementById('modalTitle').textContent = 'Оплата: ' + label;
+    document.getElementById('modalAmount').textContent = '$' + amount;
+    document.getElementById('modalComment').textContent = '«' + comment + '»';
+    document.getElementById('paymentModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('paymentModal').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeModal();
+  });
+</script>
+</body>
+</html>
