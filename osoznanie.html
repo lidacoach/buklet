@@ -184,10 +184,6 @@
     background: rgba(80,200,120,0.08); border-radius: 10px;
   }
   .modal-instruction strong { color: var(--deep-emerald); }
-  .modal-comment {
-    font-size: 14px; color: var(--mid); margin-top: 8px;
-    font-style: italic;
-  }
 
   .contact {
     text-align: center; padding-top: 24px; margin-top: 28px;
@@ -426,10 +422,10 @@
 
   <div class="part-section">
     <div class="part-label">Оплата</div>
-    <button class="pay-btn pay-btn-2" onclick="openPayment('Первая часть курса', 539, 'Осознание - Часть 1')">
+    <button class="pay-btn pay-btn-2" onclick="openPayment('Первая часть курса', 539)">
       ОПЛАТИТЬ ПЕРВУЮ ЧАСТЬ КУРСА - $539
     </button>
-    <button class="pay-btn pay-btn-3" onclick="openPayment('Весь курс', 980, 'Осознание - весь курс')">
+    <button class="pay-btn pay-btn-3" onclick="openPayment('Весь курс', 980)">
       ОПЛАТИТЬ ВЕСЬ КУРС - $980
     </button>
   </div>
@@ -475,18 +471,15 @@
     </div>
 
     <div class="modal-instruction">
-      <p><strong>В комментарии к платежу укажи:</strong></p>
-      <div class="modal-comment" id="modalComment"></div>
-      <p style="margin-top:12px;">После оплаты пришли скриншот в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю тебя в закрытую группу.</p>
+      <p>После оплаты пришли скриншот в Телеграм <a href="https://t.me/lidacoach" class="contact-link">@lidacoach</a>, и я добавлю тебя в закрытую группу.</p>
     </div>
   </div>
 </div>
 
 <script>
-  function openPayment(label, amount, comment) {
+  function openPayment(label, amount) {
     document.getElementById('modalTitle').textContent = 'Оплата: ' + label;
     document.getElementById('modalAmount').textContent = '$' + amount;
-    document.getElementById('modalComment').textContent = '«' + comment + '»';
     document.getElementById('paymentModal').classList.add('active');
     document.body.style.overflow = 'hidden';
   }
